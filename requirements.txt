@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+faiss-cpu
+pypdf2
+python-dotenv
+numpy
+sentence-transformers
+langchain>=1.2.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai

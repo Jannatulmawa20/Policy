@@ -1,0 +1,22 @@
+| Emp ID | Employee Name     | Designation               | Department    | Shift | Joining Date | Experience (Years) | Salary (BDT) |
+| -----: | ----------------- | ------------------------- | ------------- | ----- | ------------ | -----------------: | -----------: |
+|  GF001 | Abdul Karim       | Factory Manager           | Management    | Day   | 2012-03-15   |                 12 |       65,000 |
+|  GF002 | Salma Akter       | HR Officer                | HR & Admin    | Day   | 2018-07-01   |                  6 |       28,000 |
+|  GF003 | Md. Anwar Hossain | Production Manager        | Production    | Day   | 2014-01-20   |                 10 |       55,000 |
+|  GF004 | Rokeya Begum      | Line Supervisor           | Sewing        | Day   | 2016-05-10   |                  8 |       32,000 |
+|  GF005 | Jahangir Alam     | Cutting Master            | Cutting       | Day   | 2015-08-18   |                  9 |       30,000 |
+|  GF006 | Shirin Akter      | Sewing Operator           | Sewing        | Day   | 2020-02-12   |                  4 |       15,000 |
+|  GF007 | Monirul Islam     | Sewing Operator           | Sewing        | Night | 2021-06-01   |                  3 |       15,500 |
+|  GF008 | Nasima Khatun     | Quality Controller (QC)   | Quality       | Day   | 2019-09-25   |                  5 |       22,000 |
+|  GF009 | Rafiqul Islam     | Finishing Supervisor      | Finishing     | Day   | 2017-11-03   |                  7 |       29,000 |
+|  GF010 | Parvin Akter      | Finishing Operator        | Finishing     | Night | 2021-01-15   |                  3 |       14,500 |
+|  GF011 | Aminul Haque      | Store Keeper              | Store         | Day   | 2018-04-08   |                  6 |       24,000 |
+|  GF012 | Shahinur Rahman   | Warehouse Assistant       | Store         | Night | 2022-03-05   |                  2 |       13,000 |
+|  GF013 | Mostafa Kamal     | Maintenance Technician    | Maintenance   | Day   | 2016-12-19   |                  8 |       27,000 |
+|  GF014 | Liza Akter        | Compliance Officer        | Compliance    | Day   | 2019-06-30   |                  5 |       35,000 |
+|  GF015 | Md. Selim Reza    | Merchandiser              | Merchandising | Day   | 2017-02-14   |                  7 |       38,000 |
+|  GF016 | Tania Sultana     | Assistant Merchandiser    | Merchandising | Day   | 2021-10-01   |                  3 |       22,000 |
+|  GF017 | Abdul Mannan      | Security Supervisor       | Security      | Night | 2013-09-09   |                 10 |       26,000 |
+|  GF018 | Rina Begum        | Office Assistant          | Admin         | Day   | 2020-08-17   |                  4 |       16,000 |
+|  GF019 | Kamrul Hasan      | Cutting Helper            | Cutting       | Day   | 2022-01-10   |                  2 |       12,500 |
+|  GF020 | Rubel Mia         | Loading & Unloading Staff | Logistics     | Night | 2019-05-22   |                  5 |       14,000 |
